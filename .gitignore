@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+.venv/
+venv/
+.env
+ct.txt
+sm.txt
+ss.txt
+pub_key.txt
+sec_key.txt
